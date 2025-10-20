@@ -1,0 +1,47 @@
+# Build outputs
+dist/
+
+# Dependencies
+node_modules/
+spa/node_modules/
+
+# Environment files
+.env
+.env.local
+.env.*.local
+spa/.env
+spa/.env.local
+
+# Quasar build cache
+spa/.quasar/
+.quasar/
+
+# OS files
+.DS_Store
+.thumbs.db
+Thumbs.db
+
+# Editor files
+.idea/
+.vscode/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.swp
+*.swo
+
+# Logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+*.log
+
+# Temporary files
+*.tmp
+*.temp
+
+# Backup files
+*_backup_*.zip
+*.bak
+
